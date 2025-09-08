@@ -1,0 +1,36 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: inherit;
+}
+
+img,
+video {
+  display: block;
+}
+
+body {
+  font-family: Figtree;
+}
+header {
+  background: #1d1d67;
+}
+h1 {
+  color: white;
+}
+.menu-bar {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 10px 20px;
+}
+
+h2 {
+  color: #1d1d67;
+  font-family: "Cherry Swash";
+  font-size: 15px;
+}
